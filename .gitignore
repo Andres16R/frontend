@@ -40,3 +40,55 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# >>> auto: archivos innecesarios >>>
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vs/
+*.swp
+# Claude / IA local
+.claude/settings.local.json
+# SO
+.DS_Store
+Thumbs.db
+desktop.ini
+# Logs y temporales
+logs/
+*.log
+*.log.*
+*.tmp
+*.bak
+hs_err_pid*
+# Secretos y entornos locales
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+# Node / Angular / React Native
+node_modules/
+dist/
+.angular/
+.nx/
+coverage/
+.next/
+.expo/
+npm-debug.log*
+yarn-error.log*
+.eslintcache
+*.tsbuildinfo
+android/.gradle/
+android/app/build/
+ios/Pods/
+# <<< auto <<<
